@@ -1,5 +1,7 @@
 # Ethyca Technical Challenge — Interactive Data Map (TypeScript)
 
+[![CI](https://github.com/sumoward/typescript-takehome/actions/workflows/ci.yml/badge.svg)](https://github.com/sumoward/typescript-takehome/actions/workflows/ci.yml) [![TypeScript](https://img.shields.io/badge/TypeScript-React%2019-3178c6.svg)](package.json)
+
 An interactive, browser-based GDPR Article 30 **Data Map Visualizer** built with React 19, TypeScript, and Vite.
 
 > **Wiki & Reflections:** See [`wiki/Home.md`](wiki/Home.md) and [`wiki/Lessons-Learned.md`](wiki/Lessons-Learned.md) for architecture notes and lessons learned on AI, TypeScript, and Ethyca's take-home challenges.
