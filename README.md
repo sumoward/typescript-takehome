@@ -2,6 +2,8 @@
 
 An interactive, browser-based GDPR Article 30 **Data Map Visualizer** built with React 19, TypeScript, and Vite.
 
+> **Wiki & Reflections:** See [`wiki/Home.md`](wiki/Home.md) and [`wiki/Lessons-Learned.md`](wiki/Lessons-Learned.md) for architecture notes and lessons learned on AI, TypeScript, and Ethyca's take-home challenges.
+
 ## Features
 
 - **Dynamic Grid Layout**: Groups systems automatically into columns by **System Type** (`Application`, `Service`, `Database`, `Integration`) or by **Data Use** (`advertising.first_party`, `advertising.third_party`, `improve.system`, `provide.system`, etc., plus `No Declared Data Use` for systems without declarations). Adding or removing systems dynamically re-layouts the grid.
