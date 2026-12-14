@@ -58,3 +58,14 @@ Approximately 2.5 hours total (data modeling & normalization, UI layout & SVG de
 
 ## Feedback on This Challenge
 This is a well-scoped, domain-relevant challenge! Including realistic quirks in `sample_data.json` (like the duplicate `orders_service` and empty `privacy_declarations` on `search_database`) is a great touch that rewards careful data inspection.
+
+## Documentation
+
+- [Project wiki](https://github.com/sumoward/typescript-takehome/wiki)
+- [Contributing](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
+- [Code of conduct](CODE_OF_CONDUCT.md)
+
+## Licence
+
+MIT — see [LICENSE](LICENSE).
